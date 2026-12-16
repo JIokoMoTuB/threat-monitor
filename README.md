@@ -31,7 +31,7 @@
 
 ## Требования
 - Python 3.8+
- - Библиотеки: `requests`, `pandas`, `matplotlib` (+ `json` — встроенная)
+ - Библиотеки: `requests`, `pandas`, `matplotlib` (+ `json` - встроенная)
 - Скачать
   ```
   git clone https://github.com/JIokoMoTuB/threat-monitor/
