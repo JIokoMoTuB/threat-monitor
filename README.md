@@ -57,6 +57,10 @@ pip install requests pandas matplotlib
 
 ## Запуск
 Перед первым запуском:
+```
     python generate_test_data.py   (создаёт тестовые данные)
+```
 Запуск:
+```
     python main.py
+```
