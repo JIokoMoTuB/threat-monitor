@@ -5,11 +5,11 @@
   Этап 1. Сбор данных
     - читает лог Suricata из data/suricata/eve.json;
     - проверяет внешние IP через VirusTotal:
-        * если в config.json указан ключ API — делает настоящий запрос в интернет;
+        * если в config.json указан ключ API - делает настоящий запрос в интернет;
         * если ключа нет — берёт заранее подготовленные примеры ответов
           из папки data/virustotal (демо-режим);
     - получает оценки CVSS для CVE из алертов через Vulners:
-        * если в config.json указан ключ API — настоящий запрос к API Vulners;
+        * если в config.json указан ключ API - настоящий запрос к API Vulners;
         * если ключа нет — берёт учебные данные из data/vulners_demo.json.
 
   Этап 2. Анализ данных
@@ -50,9 +50,9 @@ pip install requests pandas matplotlib
 
 | Параметр | Что означает |
 |---|---|
-| `virustotal_api_key` | Ключ API VirusTotal. Пустой — демо-режим (примеры из `data/virustotal/`). Заполнен — реальные запросы к API. |
-| `vulners_api_key` | Ключ API Vulners. Пустой — демо-режим (учебные данные из `data/vulners_demo.json`). Заполнен — реальные запросы к API Vulners. |
-| `telegram.bot_token`, `telegram.chat_id` | Токен бота и ID чата. Если оба заполнены — уведомление реально уходит в Telegram. Если пустые — сообщение выводится в консоль (имитация). |
+| `virustotal_api_key` | Ключ API VirusTotal. Пустой - демо-режим (примеры из `data/virustotal/`). Заполнен - реальные запросы к API. |
+| `vulners_api_key` | Ключ API Vulners. Пустой — демо-режим (учебные данные из `data/vulners_demo.json`). Заполнен - реальные запросы к API Vulners. |
+| `telegram.bot_token`, `telegram.chat_id` | Токен бота и ID чата. Если оба заполнены - уведомление реально уходит в Telegram. Если пустые — сообщение выводится в консоль (имитация). |
 | `email.to` | Адрес получателя для имитации письма. |
 | `thresholds.dns_queries_per_ip` | Сколько DNS-запросов с одного IP считать подозрительным (по умолчанию 10). |
 | `thresholds.vt_malicious_engines` | Сколько антивирусов VirusTotal должно пометить IP вредоносным, чтобы считать его угрозой (по умолчанию 3). |
