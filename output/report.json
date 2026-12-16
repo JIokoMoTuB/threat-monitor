@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-16T11:40:29",
+  "virustotal_mode": "demo",
+  "vulners_mode": "demo",
+  "summary": {
+    "total_events": 33,
+    "dns_events": 28,
+    "alert_events": 5,
+    "threats_found": 4,
+    "vulnerabilities_checked": 3,
+    "vulnerabilities_found": 2
+  },
+  "threats": [
+    {
+      "ip": "192.168.1.23",
+      "risk": "высокий",
+      "reasons": [
+        "Сработали правила Suricata: алертов — 5, например «ET EXPLOIT Apache Log4j RCE Attempt (CVE-2021-44228)»"
+      ],
+      "dns_queries": 2,
+      "suricata_alerts": 5,
+      "vt_malicious": 0,
+      "vt_total": 0
+    },
+    {
+      "ip": "203.0.113.10",
+      "risk": "высокий",
+      "reasons": [
+        "VirusTotal: 26 из 101 антивирусов считают IP вредоносным (страна: NL, владелец: Example Hosting B.V., с ним связывался хост 192.168.1.23)"
+      ],
+      "dns_queries": 0,
+      "suricata_alerts": 0,
+      "vt_malicious": 26,
+      "vt_total": 101
+    },
+    {
+      "ip": "203.0.113.66",
+      "risk": "средний",
+      "reasons": [
+        "VirusTotal: 6 из 90 антивирусов считают IP вредоносным (страна: DE, владелец: Sample Network GmbH, с ним связывался хост 192.168.1.23)"
+      ],
+      "dns_queries": 0,
+      "suricata_alerts": 0,
+      "vt_malicious": 6,
+      "vt_total": 90
+    },
+    {
+      "ip": "192.168.1.15",
+      "risk": "низкий",
+      "reasons": [
+        "Частые DNS-запросы: 14 запросов, уникальных доменов: 14"
+      ],
+      "dns_queries": 14,
+      "suricata_alerts": 0,
+      "vt_malicious": 0,
+      "vt_total": 0
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2021-44228",
+      "cvss_score": 10.0,
+      "cvss_version": "3.1",
+      "product": "Apache Log4j (Log4Shell)",
+      "is_threat": true,
+      "recommendation": "Проверить версии ПО «Apache Log4j (Log4Shell)» и установить обновление по рекомендациям производителя.",
+      "alert_signature": "ET EXPLOIT Apache Log4j RCE Attempt (CVE-2021-44228)"
+    },
+    {
+      "cve": "CVE-2014-0160",
+      "cvss_score": 7.5,
+      "cvss_version": "3.1",
+      "product": "OpenSSL (Heartbleed)",
+      "is_threat": true,
+      "recommendation": "Проверить версии ПО «OpenSSL (Heartbleed)» и установить обновление по рекомендациям производителя.",
+      "alert_signature": "ET EXPLOIT OpenSSL TLS Heartbeat Information Disclosure (CVE-2014-0160)"
+    },
+    {
+      "cve": "CVE-2023-38546",
+      "cvss_score": 3.7,
+      "cvss_version": "3.1",
+      "product": "curl / libcurl (cookie injection)",
+      "is_threat": false,
+      "recommendation": null,
+      "alert_signature": "ET INFO curl Cookie Injection Attempt (CVE-2023-38546)"
+    }
+  ],
+  "dns_top5": [
+    {
+      "ip": "192.168.1.15",
+      "dns_queries": 14,
+      "unique_domains": 14
+    },
+    {
+      "ip": "192.168.1.10",
+      "dns_queries": 5,
+      "unique_domains": 5
+    },
+    {
+      "ip": "192.168.1.20",
+      "dns_queries": 4,
+      "unique_domains": 4
+    },
+    {
+      "ip": "192.168.1.30",
+      "dns_queries": 3,
+      "unique_domains": 3
+    },
+    {
+      "ip": "192.168.1.23",
+      "dns_queries": 2,
+      "unique_domains": 2
+    }
+  ]
+}

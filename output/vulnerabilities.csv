@@ -1,0 +1,4 @@
+﻿cve,cvss_score,cvss_version,product,is_threat,alert_signature,recommendation
+CVE-2021-44228,10.0,3.1,Apache Log4j (Log4Shell),True,ET EXPLOIT Apache Log4j RCE Attempt (CVE-2021-44228),Проверить версии ПО «Apache Log4j (Log4Shell)» и установить обновление по рекомендациям производителя.
+CVE-2014-0160,7.5,3.1,OpenSSL (Heartbleed),True,ET EXPLOIT OpenSSL TLS Heartbeat Information Disclosure (CVE-2014-0160),Проверить версии ПО «OpenSSL (Heartbleed)» и установить обновление по рекомендациям производителя.
+CVE-2023-38546,3.7,3.1,curl / libcurl (cookie injection),False,ET INFO curl Cookie Injection Attempt (CVE-2023-38546),

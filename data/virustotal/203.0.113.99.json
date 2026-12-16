@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "203.0.113.99",
+    "type": "ip_address",
+    "attributes": {
+      "country": "US",
+      "as_owner": "Example CDN Inc.",
+      "last_analysis_stats": {
+        "harmless": 75,
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 15
+      }
+    }
+  }
+}

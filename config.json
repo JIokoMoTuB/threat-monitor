@@ -1,0 +1,26 @@
+{
+  "virustotal_api_key": "",
+  "vulners_api_key": "",
+
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+
+  "email": {
+    "to": "mail@example.com"
+  },
+
+  "thresholds": {
+    "dns_queries_per_ip": 10,
+    "vt_malicious_engines": 3,
+    "cvss_threshold": 7.0
+  },
+
+  "paths": {
+    "suricata_log": "data/suricata/eve.json",
+    "virustotal_demo_dir": "data/virustotal",
+    "vulners_demo_file": "data/vulners_demo.json",
+    "output_dir": "output"
+  }
+}

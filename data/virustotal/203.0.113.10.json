@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "203.0.113.10",
+    "type": "ip_address",
+    "attributes": {
+      "country": "NL",
+      "as_owner": "Example Hosting B.V.",
+      "last_analysis_stats": {
+        "harmless": 55,
+        "malicious": 26,
+        "suspicious": 4,
+        "undetected": 16
+      }
+    }
+  }
+}

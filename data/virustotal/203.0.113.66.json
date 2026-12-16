@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "203.0.113.66",
+    "type": "ip_address",
+    "attributes": {
+      "country": "DE",
+      "as_owner": "Sample Network GmbH",
+      "last_analysis_stats": {
+        "harmless": 72,
+        "malicious": 6,
+        "suspicious": 1,
+        "undetected": 11
+      }
+    }
+  }
+}

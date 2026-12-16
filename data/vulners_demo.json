@@ -1,0 +1,66 @@
+{
+  "synthetic": true,
+  "description": "Учебные данные для демо-режима: известные CVE и их базовые оценки CVSS v3.1 из открытых источников (NVD). Не являются ответом реального API Vulners.",
+  "records": [
+    {
+      "cve": "CVE-2021-44228",
+      "cvss_score": 10.0,
+      "cvss_version": "3.1",
+      "product": "Apache Log4j (Log4Shell)"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "cvss_score": 10.0,
+      "cvss_version": "3.1",
+      "product": "Windows Netlogon (Zerologon)"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "cvss_score": 9.8,
+      "cvss_version": "3.1",
+      "product": "Microsoft Exchange Server (ProxyShell)"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "cvss_score": 9.8,
+      "cvss_version": "3.1",
+      "product": "Windows Remote Desktop (BlueKeep)"
+    },
+    {
+      "cve": "CVE-2023-34362",
+      "cvss_score": 9.8,
+      "cvss_version": "3.1",
+      "product": "Progress MOVEit Transfer"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "cvss_score": 8.8,
+      "cvss_version": "3.1",
+      "product": "Windows Print Spooler (PrintNightmare)"
+    },
+    {
+      "cve": "CVE-2023-38545",
+      "cvss_score": 8.8,
+      "cvss_version": "3.1",
+      "product": "curl / libcurl"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "cvss_score": 8.1,
+      "cvss_version": "3.1",
+      "product": "Windows SMBv1 (EternalBlue)"
+    },
+    {
+      "cve": "CVE-2014-0160",
+      "cvss_score": 7.5,
+      "cvss_version": "3.1",
+      "product": "OpenSSL (Heartbleed)"
+    },
+    {
+      "cve": "CVE-2023-38546",
+      "cvss_score": 3.7,
+      "cvss_version": "3.1",
+      "product": "curl / libcurl (cookie injection)"
+    }
+  ]
+}
